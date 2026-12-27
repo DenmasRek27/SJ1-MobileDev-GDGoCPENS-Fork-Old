@@ -17,8 +17,8 @@ class Profil {
 }
 
 const profilUtama = Profil(
-  nama: 'Nara Putri',
-  programStudi: 'TRM',
-  semester: 1,
+  nama: 'Wisam',
+  programStudi: 'IT',
+  semester: 5,
   minat: ['Mobile', 'Backend'],
 );

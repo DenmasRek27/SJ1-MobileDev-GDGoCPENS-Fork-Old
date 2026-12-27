@@ -14,7 +14,7 @@ class MainApp extends StatelessWidget {
     return const MaterialApp(
       title: 'Profil Saya',
       debugShowCheckedModeBanner: false,
-      home: MyHomePage(title: 'Profil Saya'),
+      home: MyHomePage(title: 'Profil Peserta'),
     );
   }
 }
@@ -60,6 +60,27 @@ class MyHomePage extends StatelessWidget {
                     color: Colors.black87,
                   ),
                 ),
+              ),
+              Text(
+                profilUtama.nama,
+                style: const TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.black87,
+                ),
+              ),
+              Text(
+                '${profilUtama.programStudi} / Semester ${profilUtama.semester}',
+              ),
+              Text(
+                buatSapaan(profilUtama.nama.split(' ').first),
+                style: const TextStyle(
+                  fontSize: 18, 
+                  color: Color(0xFF1A73E8)
+                  ),
+              ),
+              Text(
+                profilUtama.minat.join(' dan '),
               ),
             ],
           ),
