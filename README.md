@@ -74,39 +74,10 @@ Buka `lib/profil.dart`, ubah nilai `nama`, `programStudi`, `semester`, dan `mina
 
 Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
 
-Pilih **salah satu** cara berikut:
-
----
-
-### Opsi A — Membuat Repositori Baru di GitHub *(Setelah `git clone`)*
-
-Asumsi kamu sudah melakukan `git clone` dan sedang berada di dalam folder `Mobile-StudyJam-1`:
-
-1. Buka [GitHub](https://github.com/new) → login ke akun kamu.
-2. Pada kolom **Repository name**, isi persis: **`SJ1-MobileDev-GDGoCPENS`**.
-3. Pilih **Public**, lalu **jangan** centang *Add a README file* / *.gitignore* (biarkan kosong).
-4. Klik **Create repository** dan salin URL repositori kamu, contoh:
-   ```text
-   https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
-   ```
-5. Ubah data profil di `lib/profil.dart`.
-6. Ganti alamat remote `origin` dari repo starter ke repositori baru kamu, lalu **commit & push**:
-   ```bash
-   git remote set-url origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
-   git add .
-   git commit -m "Study Jam 1: Ubah data profil pribadi"
-   git branch -M main
-   git push -u origin main
-   ```
-
----
-
-### Opsi B — Fork Repositori
-
 1. Buka halaman repositori ini di GitHub: `https://github.com/Wisam23-am/Mobile-StudyJam-1`.
 2. Klik tombol **Fork** di pojok kanan atas.
 3. Pada kolom **Repository name**, ubah menjadi **`SJ1-MobileDev-GDGoCPENS`** → klik **Create fork**.
-4. Clone hasil fork dari akun kamu sendiri:
+4. Clone hasil fork dari akun kamu sendiri *(ganti `<USERNAME>` dengan username GitHub kamu)*:
    ```bash
    git clone https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
    cd SJ1-MobileDev-GDGoCPENS
