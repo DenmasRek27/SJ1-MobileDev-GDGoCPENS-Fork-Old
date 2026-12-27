@@ -69,3 +69,84 @@ lib/
 
 ## Coba Ubah Data Sendiri
 Buka `lib/profil.dart`, ubah nilai `nama`, `programStudi`, `semester`, dan `minat` pada `profilUtama` sesuai data kamu sendiri, lalu tekan **Save** atau **`r`** di terminal untuk melihat hasilnya langsung di layar!
+
+## Pengumpulan Tugas ke GitHub
+
+Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
+
+Sebelum push, simpan tangkapan layar aplikasi yang sudah berjalan dengan data kamu sendiri ke folder `screenshots/profil-app.png` (tips cepat lewat terminal jika HP Android tercolok USB):
+```bash
+adb exec-out screencap -p > screenshots/profil-app.png
+```
+
+Pilih **salah satu** cara berikut:
+
+---
+
+### Opsi A — Membuat Repositori Baru di GitHub
+
+1. Buka [GitHub](https://github.com/new) → login ke akun kamu.
+2. Pada kolom **Repository name**, isi persis: **`SJ1-MobileDev-GDGoCPENS`**.
+3. Pilih **Public**, lalu **jangan** centang *Add a README file* / *.gitignore* (biarkan kosong).
+4. Klik **Create repository** dan salin URL repositori kamu, contoh:
+   ```text
+   https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
+   ```
+
+**Jika proyek kamu baru dibuat dari nol (`flutter create`) — belum ada `.git`:**
+```bash
+git init
+git add .
+git commit -m "Study Jam 1: Aplikasi Profil Flutter"
+git branch -M main
+git remote add origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
+git push -u origin main
+```
+
+**Jika sebelumnya kamu sudah `git clone` dari repo ini (`Wisam23-am/Mobile-StudyJam-1`):**
+Ganti alamat `origin` ke repositori baru kamu agar tidak muncul error `remote origin already exists`:
+```bash
+git remote set-url origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
+git add .
+git commit -m "Study Jam 1: Ubah data profil pribadi"
+git branch -M main
+git push -u origin main
+```
+
+---
+
+### Opsi B — Fork Repositori
+
+1. Buka halaman repositori ini di GitHub: `https://github.com/Wisam23-am/Mobile-StudyJam-1`.
+2. Klik tombol **Fork** di pojok kanan atas.
+3. Pada kolom **Repository name**, ubah menjadi **`SJ1-MobileDev-GDGoCPENS`** → klik **Create fork**.
+4. Clone hasil fork dari akun kamu sendiri:
+   ```bash
+   git clone https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
+   cd SJ1-MobileDev-GDGoCPENS
+   flutter pub get
+   ```
+5. Ubah data profil di `lib/profil.dart`, tambahkan screenshot ke `screenshots/profil-app.png`, lalu **commit & push**:
+   ```bash
+   git status
+   git add .
+   git commit -m "Study Jam 1: Ubah data profil pribadi"
+   git push origin main
+   ```
+
+---
+
+### Cek Perubahan / Update Berikutnya (Commit & Push)
+Setiap kali kamu melakukan perubahan kode atau file baru, ulangi 3 langkah ini:
+```bash
+git add .
+git commit -m "pesan singkat perubahan kamu"
+git push
+```
+
+### Checklist Sebelum Mengumpulkan Link Repo
+- [ ] Nama repositori sudah **`SJ1-MobileDev-GDGoCPENS`** dan bersifat **Public**
+- [ ] Data di `lib/profil.dart` sudah diubah ke profil kamu sendiri
+- [ ] File `screenshots/profil-app.png` sudah ter-upload sebagai bukti aplikasi berjalan
+- [ ] File `README.md` sudah ada dan rapi
+
