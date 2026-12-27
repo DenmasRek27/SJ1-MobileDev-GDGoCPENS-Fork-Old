@@ -74,16 +74,13 @@ Buka `lib/profil.dart`, ubah nilai `nama`, `programStudi`, `semester`, dan `mina
 
 Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
 
-Sebelum push, simpan tangkapan layar aplikasi yang sudah berjalan dengan data kamu sendiri ke folder `screenshots/profil-app.png` (tips cepat lewat terminal jika HP Android tercolok USB):
-```bash
-adb exec-out screencap -p > screenshots/profil-app.png
-```
-
 Pilih **salah satu** cara berikut:
 
 ---
 
-### Opsi A — Membuat Repositori Baru di GitHub
+### Opsi A — Membuat Repositori Baru di GitHub *(Setelah `git clone`)*
+
+Asumsi kamu sudah melakukan `git clone` dan sedang berada di dalam folder `Mobile-StudyJam-1`:
 
 1. Buka [GitHub](https://github.com/new) → login ke akun kamu.
 2. Pada kolom **Repository name**, isi persis: **`SJ1-MobileDev-GDGoCPENS`**.
@@ -92,26 +89,15 @@ Pilih **salah satu** cara berikut:
    ```text
    https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
    ```
-
-**Jika proyek kamu baru dibuat dari nol (`flutter create`) — belum ada `.git`:**
-```bash
-git init
-git add .
-git commit -m "Study Jam 1: Aplikasi Profil Flutter"
-git branch -M main
-git remote add origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
-git push -u origin main
-```
-
-**Jika sebelumnya kamu sudah `git clone` dari repo ini (`Wisam23-am/Mobile-StudyJam-1`):**
-Ganti alamat `origin` ke repositori baru kamu agar tidak muncul error `remote origin already exists`:
-```bash
-git remote set-url origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
-git add .
-git commit -m "Study Jam 1: Ubah data profil pribadi"
-git branch -M main
-git push -u origin main
-```
+5. Ubah data profil di `lib/profil.dart`.
+6. Ganti alamat remote `origin` dari repo starter ke repositori baru kamu, lalu **commit & push**:
+   ```bash
+   git remote set-url origin https://github.com/<USERNAME>/SJ1-MobileDev-GDGoCPENS.git
+   git add .
+   git commit -m "Study Jam 1: Ubah data profil pribadi"
+   git branch -M main
+   git push -u origin main
+   ```
 
 ---
 
@@ -126,7 +112,7 @@ git push -u origin main
    cd SJ1-MobileDev-GDGoCPENS
    flutter pub get
    ```
-5. Ubah data profil di `lib/profil.dart`, tambahkan screenshot ke `screenshots/profil-app.png`, lalu **commit & push**:
+5. Ubah data profil di `lib/profil.dart`, lalu **commit & push**:
    ```bash
    git status
    git add .
@@ -147,6 +133,5 @@ git push
 ### Checklist Sebelum Mengumpulkan Link Repo
 - [ ] Nama repositori sudah **`SJ1-MobileDev-GDGoCPENS`** dan bersifat **Public**
 - [ ] Data di `lib/profil.dart` sudah diubah ke profil kamu sendiri
-- [ ] File `screenshots/profil-app.png` sudah ter-upload sebagai bukti aplikasi berjalan
 - [ ] File `README.md` sudah ada dan rapi
 
