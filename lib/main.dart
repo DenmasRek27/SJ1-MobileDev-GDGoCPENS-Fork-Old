@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'halo.dart';
 import 'profil.dart';
 
@@ -74,14 +74,9 @@ class MyHomePage extends StatelessWidget {
               ),
               Text(
                 buatSapaan(profilUtama.nama.split(' ').first),
-                style: const TextStyle(
-                  fontSize: 18, 
-                  color: Color(0xFF1A73E8)
-                  ),
+                style: const TextStyle(fontSize: 18, color: Color(0xFF1A73E8)),
               ),
-              Text(
-                profilUtama.minat.join(' dan '),
-              ),
+              Text(profilUtama.minat.join(' dan ')),
             ],
           ),
         ),
